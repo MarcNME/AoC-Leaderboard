@@ -32,3 +32,12 @@ A simple discord bot to track a [Advent of Code](https://adventofcode.com/) lead
     ```bash
     python3 bot.py
     ```
+- With Docker:
+    ```bash
+    docker build -t aoc-leaderboard .
+    docker run -d --name aoc-leaderboard --restart unless-stopped --env-file .env aoc-leaderboard
+    ```
+- With the prebuilt image from GitHub Container Registry:
+    ```bash
+    docker run -d --name aoc-leaderboard --restart unless-stopped --env-file .env ghcr.io/marcnme/aoc-leaderboard:latest
+    ```
