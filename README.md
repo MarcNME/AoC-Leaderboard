@@ -41,3 +41,7 @@ A simple discord bot to track a [Advent of Code](https://adventofcode.com/) lead
     ```bash
     docker run -d --name aoc-leaderboard --restart unless-stopped --env-file .env ghcr.io/marcnme/aoc-leaderboard:latest
     ```
+- With Docker Compose (pulls the prebuilt image, add `--build` to build locally instead):
+    ```bash
+    docker compose up -d
+    ```

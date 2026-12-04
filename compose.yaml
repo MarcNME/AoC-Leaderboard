@@ -1,0 +1,7 @@
+services:
+  bot:
+    image: ghcr.io/marcnme/aoc-leaderboard:latest
+    build: .
+    container_name: aoc-leaderboard
+    restart: unless-stopped
+    env_file: .env
